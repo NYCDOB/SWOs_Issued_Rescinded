@@ -1639,6 +1639,20 @@
  },
  {
 	"Borough Name": "Manhattan",
+	"Complaint Number": "1444488",
+	"BIN": "1088832",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.75661",
+	"Longitude": "-73.96935",
+	"Address": "210         EAST   52 STREET",
+	"Community Board": "106"
+ },
+ {
+	"Borough Name": "Manhattan",
 	"Complaint Number": "1450325",
 	"BIN": "1043347",
 	"Disposition Code": "L2",
@@ -1817,6 +1831,20 @@
 	"Latitude": "40.72504",
 	"Longitude": "-73.98917",
 	"Address": "60          EAST 3 STREET",
+	"Community Board": "103"
+ },
+ {
+	"Borough Name": "Manhattan",
+	"Complaint Number": "1467217",
+	"BIN": "1006233",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.72674",
+	"Longitude": "-73.98754",
+	"Address": "322         EAST 6 STREET",
 	"Community Board": "103"
  },
  {
@@ -31655,6 +31683,20 @@
  },
  {
 	"Borough Name": "Manhattan",
+	"Complaint Number": "1743024",
+	"BIN": "1001245",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.71087",
+	"Longitude": "-74.00839",
+	"Address": "22          ANN STREET",
+	"Community Board": "101"
+ },
+ {
+	"Borough Name": "Manhattan",
 	"Complaint Number": "1743103",
 	"BIN": "1010692",
 	"Disposition Code": "L2",
@@ -32281,6 +32323,20 @@
 	"Latitude": "40.75754",
 	"Longitude": "-73.96407",
 	"Address": "1005           1 AVENUE",
+	"Community Board": "106"
+ },
+ {
+	"Borough Name": "Manhattan",
+	"Complaint Number": "1745420",
+	"BIN": "1036461",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.75719",
+	"Longitude": "-73.97128",
+	"Address": "575         LEXINGTON AVENUE",
 	"Community Board": "106"
  },
  {
@@ -33150,6 +33206,20 @@
 	"Longitude": "-73.91553",
 	"Address": "413         EAST 154 STREET",
 	"Community Board": "201"
+ },
+ {
+	"Borough Name": "Bronx",
+	"Complaint Number": "2266864",
+	"BIN": "2071222",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.89912",
+	"Longitude": "-73.84956",
+	"Address": "4418        BRUNER AVENUE",
+	"Community Board": "212"
  },
  {
 	"Borough Name": "Bronx",
@@ -34970,6 +35040,20 @@
 	"Longitude": "-73.86463",
 	"Address": "2951        WALLACE AVENUE",
 	"Community Board": "211"
+ },
+ {
+	"Borough Name": "Bronx",
+	"Complaint Number": "2400101",
+	"BIN": "2114838",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.81823",
+	"Longitude": "-73.88622",
+	"Address": "842         BRYANT AVENUE",
+	"Community Board": "202"
  },
  {
 	"Borough Name": "Bronx",
@@ -53996,6 +54080,20 @@
 	"Longitude": "-73.90103",
 	"Address": "2087        RYER AVENUE",
 	"Community Board": "205"
+ },
+ {
+	"Borough Name": "Bronx",
+	"Complaint Number": "2455061",
+	"BIN": "2131403",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.83519",
+	"Longitude": "-73.91142",
+	"Address": "1299        FINDLAY AVENUE",
+	"Community Board": "204"
  },
  {
 	"Borough Name": "Bronx",
@@ -96419,6 +96517,20 @@
  },
  {
 	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A37289",
+	"BIN": "3181060",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.6166",
+	"Longitude": "-73.95752",
+	"Address": "1383        EAST   17 STREET",
+	"Community Board": "314"
+ },
+ {
+	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A37295",
 	"BIN": "3062396",
 	"Disposition Code": "L2",
@@ -96556,6 +96668,20 @@
 	"Longitude": "-73.87605",
 	"Address": "136         FOUNTAIN AVENUE",
 	"Community Board": "305"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A37465",
+	"BIN": "3153135",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.62354",
+	"Longitude": "-74.0299",
+	"Address": "333         86 STREET",
+	"Community Board": "310"
  },
  {
 	"Borough Name": "Brooklyn",
@@ -96724,6 +96850,20 @@
 	"Longitude": "-73.91315",
 	"Address": "8923        AVENUE D",
 	"Community Board": "318"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A37527",
+	"BIN": "3032902",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.66943",
+	"Longitude": "-73.95145",
+	"Address": "516         EASTERN PARKWAY",
+	"Community Board": "309"
  },
  {
 	"Borough Name": "Brooklyn",
@@ -104382,6 +104522,20 @@
 	"Longitude": "-74.01093",
 	"Address": "1259          80 STREET",
 	"Community Board": "310"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A47632",
+	"BIN": "3067997",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.72089",
+	"Longitude": "-73.94357",
+	"Address": "4           RUSSELL STREET",
+	"Community Board": "301"
  },
  {
 	"Borough Name": "Brooklyn",
@@ -116845,20 +116999,6 @@
  },
  {
 	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A76654",
-	"BIN": "3319488",
-	"Disposition Code": "L2",
-	"Disposition Code Description": "Rescinded",
-	"Disposition Category": "RESCINDED",
-	"Last Disposition Date": "11/02/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.69212",
-	"Longitude": "-73.94693",
-	"Address": "735         DE KALB AVENUE",
-	"Community Board": "303"
- },
- {
-	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A76716",
 	"BIN": "3056061",
 	"Disposition Code": "L2",
@@ -120163,20 +120303,6 @@
  },
  {
 	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A86387",
-	"BIN": "3039615",
-	"Disposition Code": "L2",
-	"Disposition Code Description": "Rescinded",
-	"Disposition Category": "RESCINDED",
-	"Last Disposition Date": "11/18/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.68969",
-	"Longitude": "-73.92384",
-	"Address": "880         QUINCY STREET",
-	"Community Board": "303"
- },
- {
-	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A86396",
 	"BIN": "3430357",
 	"Disposition Code": "L2",
@@ -122767,6 +122893,20 @@
  },
  {
 	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A94354",
+	"BIN": "3131540",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.62049",
+	"Longitude": "-73.9827",
+	"Address": "1963          59 STREET",
+	"Community Board": "312"
+ },
+ {
+	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A94389",
 	"BIN": "3336341",
 	"Disposition Code": "L2",
@@ -122778,6 +122918,34 @@
 	"Longitude": "-74.03622",
 	"Address": "8902        RIDGE BOULEVARD",
 	"Community Board": "310"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A94438",
+	"BIN": "3396072",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.68002",
+	"Longitude": "-73.96125",
+	"Address": "503         GRAND AVENUE",
+	"Community Board": "308"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A94694",
+	"BIN": "3430426",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.67675",
+	"Longitude": "-73.99054",
+	"Address": "141            3 STREET",
+	"Community Board": "306"
  },
  {
 	"Borough Name": "Queens",
@@ -157669,6 +157837,20 @@
  },
  {
 	"Borough Name": "Queens",
+	"Complaint Number": "4A40951",
+	"BIN": "4615069",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.75806",
+	"Longitude": "-73.82263",
+	"Address": "41-61       BOWNE STREET",
+	"Community Board": "407"
+ },
+ {
+	"Borough Name": "Queens",
 	"Complaint Number": "4A40960",
 	"BIN": "4200473",
 	"Disposition Code": "L2",
@@ -159094,6 +159276,20 @@
 	"Longitude": "-73.83244",
 	"Address": "33-50       FARRINGTON STREET",
 	"Community Board": "407"
+ },
+ {
+	"Borough Name": "Queens",
+	"Complaint Number": "4A47632",
+	"BIN": "4011753",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.75595",
+	"Longitude": "-73.91738",
+	"Address": "32-68       44 STREET",
+	"Community Board": "401"
  },
  {
 	"Borough Name": "Queens",
@@ -161838,6 +162034,20 @@
 	"Longitude": "-73.94446",
 	"Address": "23-21         44 DRIVE",
 	"Community Board": "402"
+ },
+ {
+	"Borough Name": "Queens",
+	"Complaint Number": "4A61639",
+	"BIN": "4165296",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.72836",
+	"Longitude": "-73.75675",
+	"Address": "85-52       212 STREET",
+	"Community Board": "411"
  },
  {
 	"Borough Name": "Queens",
@@ -167605,6 +167815,34 @@
 	"Latitude": "40.6164",
 	"Longitude": "-74.06722",
 	"Address": "1101        BAY STREET",
+	"Community Board": "501"
+ },
+ {
+	"Borough Name": "Staten Island",
+	"Complaint Number": "5198900",
+	"BIN": "5000209",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.63915",
+	"Longitude": "-74.07758",
+	"Address": "430         ST MARKS PLACE",
+	"Community Board": "501"
+ },
+ {
+	"Borough Name": "Staten Island",
+	"Complaint Number": "5198901",
+	"BIN": "5000209",
+	"Disposition Code": "L2",
+	"Disposition Code Description": "Rescinded",
+	"Disposition Category": "RESCINDED",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.63915",
+	"Longitude": "-74.07758",
+	"Address": "430         ST MARKS PLACE",
 	"Community Board": "501"
  },
  {
@@ -175253,20 +175491,6 @@
  },
  {
 	"Borough Name": "Manhattan",
-	"Complaint Number": "1743024",
-	"BIN": "1001245",
-	"Disposition Code": "L3",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "12/10/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.71087",
-	"Longitude": "-74.00839",
-	"Address": "22          ANN STREET",
-	"Community Board": "101"
- },
- {
-	"Borough Name": "Manhattan",
 	"Complaint Number": "1743055",
 	"BIN": "1088422",
 	"Disposition Code": "L1",
@@ -175729,6 +175953,34 @@
  },
  {
 	"Borough Name": "Manhattan",
+	"Complaint Number": "1744441",
+	"BIN": "1084081",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.82021",
+	"Longitude": "-73.95036",
+	"Address": "152         CONVENT AVENUE",
+	"Community Board": "109"
+ },
+ {
+	"Borough Name": "Manhattan",
+	"Complaint Number": "1744442",
+	"BIN": "1084081",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.82021",
+	"Longitude": "-73.95036",
+	"Address": "152         CONVENT AVENUE",
+	"Community Board": "109"
+ },
+ {
+	"Borough Name": "Manhattan",
 	"Complaint Number": "1744444",
 	"BIN": "1083929",
 	"Disposition Code": "L1",
@@ -175754,6 +176006,20 @@
 	"Longitude": "-73.97655",
 	"Address": "200         PARK AVENUE",
 	"Community Board": "105"
+ },
+ {
+	"Borough Name": "Manhattan",
+	"Complaint Number": "1744446",
+	"BIN": "1037546",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.74977",
+	"Longitude": "-73.97318",
+	"Address": "216         EAST 42 STREET",
+	"Community Board": "106"
  },
  {
 	"Borough Name": "Manhattan",
@@ -176037,6 +176303,20 @@
  },
  {
 	"Borough Name": "Manhattan",
+	"Complaint Number": "1744482",
+	"BIN": "1081694",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.74355",
+	"Longitude": "-73.97342",
+	"Address": "524            1 AVENUE",
+	"Community Board": "106"
+ },
+ {
+	"Borough Name": "Manhattan",
 	"Complaint Number": "1744483",
 	"BIN": "1035759",
 	"Disposition Code": "L1",
@@ -176062,6 +176342,20 @@
 	"Longitude": "-74.00834",
 	"Address": "56          HUDSON STREET",
 	"Community Board": "101"
+ },
+ {
+	"Borough Name": "Manhattan",
+	"Complaint Number": "1744492",
+	"BIN": "1081419",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.76849",
+	"Longitude": "-73.96461",
+	"Address": "101         EAST   68 STREET",
+	"Community Board": "108"
  },
  {
 	"Borough Name": "Manhattan",
@@ -176149,6 +176443,20 @@
  },
  {
 	"Borough Name": "Manhattan",
+	"Complaint Number": "1744513",
+	"BIN": "1036446",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.75563",
+	"Longitude": "-73.97135",
+	"Address": "798         3 AVENUE",
+	"Community Board": "106"
+ },
+ {
+	"Borough Name": "Manhattan",
 	"Complaint Number": "1744515",
 	"BIN": "1036446",
 	"Disposition Code": "L1",
@@ -176160,6 +176468,20 @@
 	"Longitude": "-73.97135",
 	"Address": "798         3 AVENUE",
 	"Community Board": "106"
+ },
+ {
+	"Borough Name": "Manhattan",
+	"Complaint Number": "1744519",
+	"BIN": "1035071",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.76389",
+	"Longitude": "-73.97499",
+	"Address": "9           WEST 57 STREET",
+	"Community Board": "105"
  },
  {
 	"Borough Name": "Manhattan",
@@ -176608,20 +176930,6 @@
 	"Longitude": "-73.85486",
 	"Address": "861         EAST 226 STREET",
 	"Community Board": "212"
- },
- {
-	"Borough Name": "Bronx",
-	"Complaint Number": "2400101",
-	"BIN": "2114838",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "09/25/2025",
-	"Last Disposition Year": "2025",
-	"Latitude": "40.81823",
-	"Longitude": "-73.88622",
-	"Address": "842         BRYANT AVENUE",
-	"Community Board": "202"
  },
  {
 	"Borough Name": "Bronx",
@@ -181399,20 +181707,6 @@
  },
  {
 	"Borough Name": "Bronx",
-	"Complaint Number": "2455061",
-	"BIN": "2131403",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "11/27/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.83519",
-	"Longitude": "-73.91142",
-	"Address": "1299        FINDLAY AVENUE",
-	"Community Board": "204"
- },
- {
-	"Borough Name": "Bronx",
 	"Complaint Number": "2455189",
 	"BIN": "2101570",
 	"Disposition Code": "L1",
@@ -181718,6 +182012,20 @@
 	"Longitude": "-73.89081",
 	"Address": "1971        CROTONA AVENUE",
 	"Community Board": "206"
+ },
+ {
+	"Borough Name": "Bronx",
+	"Complaint Number": "2456828",
+	"BIN": "2131136",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.82096",
+	"Longitude": "-73.80731",
+	"Address": "3169        WISSMAN AVENUE",
+	"Community Board": "210"
  },
  {
 	"Borough Name": "Bronx",
@@ -187489,6 +187797,20 @@
  },
  {
 	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A35649",
+	"BIN": "3132622",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.61752",
+	"Longitude": "-73.98183",
+	"Address": "2074          61 STREET",
+	"Community Board": "311"
+ },
+ {
+	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A35674",
 	"BIN": "3055417",
 	"Disposition Code": "L1",
@@ -187723,20 +188045,6 @@
 	"Latitude": "40.62366",
 	"Longitude": "-73.95071",
 	"Address": "2510        AVENUE K",
-	"Community Board": "314"
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A37289",
-	"BIN": "3181060",
-	"Disposition Code": "L3",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "11/16/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.6166",
-	"Longitude": "-73.95752",
-	"Address": "1383        EAST   17 STREET",
 	"Community Board": "314"
  },
  {
@@ -189012,6 +189320,20 @@
 	"Longitude": "-73.95034",
 	"Address": "924 GARAGE  EAST   27 STREET",
 	"Community Board": "314"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A39630",
+	"BIN": "3132622",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.61752",
+	"Longitude": "-73.98183",
+	"Address": "2074          61 STREET",
+	"Community Board": "311"
  },
  {
 	"Borough Name": "Brooklyn",
@@ -190916,20 +191238,6 @@
 	"Longitude": "-73.91818",
 	"Address": "467         BAINBRIDGE STREET",
 	"Community Board": "303"
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A47632",
-	"BIN": "3067997",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "02/06/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.72089",
-	"Longitude": "-73.94357",
-	"Address": "4           RUSSELL STREET",
-	"Community Board": "301"
  },
  {
 	"Borough Name": "Brooklyn",
@@ -197977,10 +198285,10 @@
 	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A85349",
 	"BIN": "3182411",
-	"Disposition Code": "L1",
+	"Disposition Code": "L3",
 	"Disposition Code Description": "Active Partial SWO",
 	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "10/20/2026",
+	"Last Disposition Date": "12/22/2026",
 	"Last Disposition Year": "2026",
 	"Latitude": "40.60975",
 	"Longitude": "-73.95876",
@@ -199428,20 +199736,6 @@
 	"Longitude": "-73.96647",
 	"Address": "901         AVENUE K",
 	"Community Board": "312"
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A89254",
-	"BIN": "3063538",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "11/16/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.71134",
-	"Longitude": "-73.96587",
-	"Address": "67          SOUTH    6 STREET",
-	"Community Board": "301"
  },
  {
 	"Borough Name": "Brooklyn",
@@ -201738,20 +202032,6 @@
 	"Longitude": "-73.96167",
 	"Address": "794         BERGEN STREET",
 	"Community Board": "308"
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A94354",
-	"BIN": "3131540",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "12/18/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.62049",
-	"Longitude": "-73.9827",
-	"Address": "1963          59 STREET",
-	"Community Board": "312"
  },
  {
 	"Borough Name": "Brooklyn",
@@ -208755,20 +209035,6 @@
  },
  {
 	"Borough Name": "Queens",
-	"Complaint Number": "4A40951",
-	"BIN": "4615069",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "07/09/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.75806",
-	"Longitude": "-73.82263",
-	"Address": "41-61       BOWNE STREET",
-	"Community Board": "407"
- },
- {
-	"Borough Name": "Queens",
 	"Complaint Number": "4A41105",
 	"BIN": "4107550",
 	"Disposition Code": "L1",
@@ -209718,20 +209984,6 @@
 	"Longitude": "-73.82277",
 	"Address": "144-41      69 AVENUE",
 	"Community Board": "408"
- },
- {
-	"Borough Name": "Queens",
-	"Complaint Number": "4A47632",
-	"BIN": "4011753",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "08/20/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.75595",
-	"Longitude": "-73.91738",
-	"Address": "32-68       44 STREET",
-	"Community Board": "401"
  },
  {
 	"Borough Name": "Queens",
@@ -212913,20 +213165,6 @@
  },
  {
 	"Borough Name": "Queens",
-	"Complaint Number": "4A61639",
-	"BIN": "4165296",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "12/11/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.72836",
-	"Longitude": "-73.75675",
-	"Address": "85-52       212 STREET",
-	"Community Board": "411"
- },
- {
-	"Borough Name": "Queens",
 	"Complaint Number": "4A61713",
 	"BIN": "4105490",
 	"Disposition Code": "L3",
@@ -213277,6 +213515,20 @@
  },
  {
 	"Borough Name": "Queens",
+	"Complaint Number": "4A62608",
+	"BIN": "4016996",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.77424",
+	"Longitude": "-73.91058",
+	"Address": "22-45       33 STREET",
+	"Community Board": "401"
+ },
+ {
+	"Borough Name": "Queens",
 	"Complaint Number": "4A62652",
 	"BIN": "4625799",
 	"Disposition Code": "L1",
@@ -213372,6 +213624,20 @@
 	"Longitude": "-73.85173",
 	"Address": "94-11       70 AVENUE",
 	"Community Board": "406"
+ },
+ {
+	"Borough Name": "Queens",
+	"Complaint Number": "4A62890",
+	"BIN": "4038494",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/22/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.73946",
+	"Longitude": "-73.88704",
+	"Address": "76-26         47 AVENUE",
+	"Community Board": "404"
  },
  {
 	"Borough Name": "Staten Island",
@@ -214948,35 +215214,7 @@
 	"Disposition Code": "L1",
 	"Disposition Code Description": "Active Partial SWO",
 	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "09/11/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.63915",
-	"Longitude": "-74.07758",
-	"Address": "430         ST MARKS PLACE",
-	"Community Board": "501"
- },
- {
-	"Borough Name": "Staten Island",
-	"Complaint Number": "5198900",
-	"BIN": "5000209",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "09/11/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.63915",
-	"Longitude": "-74.07758",
-	"Address": "430         ST MARKS PLACE",
-	"Community Board": "501"
- },
- {
-	"Borough Name": "Staten Island",
-	"Complaint Number": "5198901",
-	"BIN": "5000209",
-	"Disposition Code": "L1",
-	"Disposition Code Description": "Active Partial SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "09/11/2026",
+	"Last Disposition Date": "12/22/2026",
 	"Last Disposition Year": "2026",
 	"Latitude": "40.63915",
 	"Longitude": "-74.07758",
@@ -215032,7 +215270,7 @@
 	"Disposition Code": "L1",
 	"Disposition Code Description": "Active Partial SWO",
 	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "12/03/2026",
+	"Last Disposition Date": "12/22/2026",
 	"Last Disposition Year": "2026",
 	"Latitude": "40.58131",
 	"Longitude": "-74.11317",
@@ -221747,34 +221985,6 @@
  },
  {
 	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A37465",
-	"BIN": "3153135",
-	"Disposition Code": "A3",
-	"Disposition Code Description": "Active Full SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "04/02/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.62354",
-	"Longitude": "-74.0299",
-	"Address": "333         86 STREET",
-	"Community Board": "310"
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A37527",
-	"BIN": "3032902",
-	"Disposition Code": "A3",
-	"Disposition Code Description": "Active Full SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "11/17/2025",
-	"Last Disposition Year": "2025",
-	"Latitude": "40.66943",
-	"Longitude": "-73.95145",
-	"Address": "516         EASTERN PARKWAY",
-	"Community Board": "309"
- },
- {
-	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A37851",
 	"BIN": "3068934",
 	"Disposition Code": "A3",
@@ -223018,20 +223228,6 @@
 	"Longitude": "-73.95712",
 	"Address": "344         WILLOUGHBY AVENUE",
 	"Community Board": "303"
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A52189",
-	"BIN": "3071064",
-	"Disposition Code": "A3",
-	"Disposition Code Description": "Active Full SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "03/13/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.7073",
-	"Longitude": "-73.94807",
-	"Address": "346         LORIMER STREET",
-	"Community Board": "301"
  },
  {
 	"Borough Name": "Brooklyn",
@@ -224323,20 +224519,6 @@
  },
  {
 	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A72591",
-	"BIN": "3053115",
-	"Disposition Code": "A3",
-	"Disposition Code Description": "Active Full SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "08/17/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.68225",
-	"Longitude": "-73.94146",
-	"Address": "251         MACON STREET",
-	"Community Board": "303"
- },
- {
-	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A73546",
 	"BIN": "3128913",
 	"Disposition Code": "A3",
@@ -225398,20 +225580,6 @@
 	"Longitude": "-74.02648",
 	"Address": "439           84 STREET",
 	"Community Board": "310"
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A94438",
-	"BIN": "3396072",
-	"Disposition Code": "A3",
-	"Disposition Code Description": "Active Full SWO",
-	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "12/18/2026",
-	"Last Disposition Year": "2026",
-	"Latitude": "40.68002",
-	"Longitude": "-73.96125",
-	"Address": "503         GRAND AVENUE",
-	"Community Board": "308"
  },
  {
 	"Borough Name": "Brooklyn",
@@ -230194,7 +230362,7 @@
 	"Disposition Code": "A3",
 	"Disposition Code Description": "Active Full SWO",
 	"Disposition Category": "ACTIVE",
-	"Last Disposition Date": "10/02/2026",
+	"Last Disposition Date": "12/22/2026",
 	"Last Disposition Year": "2026",
 	"Latitude": "40.58131",
 	"Longitude": "-74.11317",
