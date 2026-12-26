@@ -182141,6 +182141,20 @@
  },
  {
 	"Borough Name": "Bronx",
+	"Complaint Number": "2457111",
+	"BIN": "2008223",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/25/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.84898",
+	"Longitude": "-73.91031",
+	"Address": "22          MT HOPE PLACE",
+	"Community Board": "205"
+ },
+ {
+	"Borough Name": "Bronx",
 	"Complaint Number": "2457146",
 	"BIN": "2018264",
 	"Disposition Code": "L1",
@@ -202634,6 +202648,20 @@
 	"Longitude": "-73.88095",
 	"Address": "240         HIGHLAND PLACE",
 	"Community Board": "305"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A95256",
+	"BIN": "3429168",
+	"Disposition Code": "L1",
+	"Disposition Code Description": "Active Partial SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/25/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.67413",
+	"Longitude": "-73.91978",
+	"Address": "398         HOWARD AVENUE",
+	"Community Board": "316"
  },
  {
 	"Borough Name": "Queens",
@@ -225944,6 +225972,48 @@
 	"Longitude": "-73.98315",
 	"Address": "49          AVENUE T",
 	"Community Board": "311"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A95215",
+	"BIN": "3189815",
+	"Disposition Code": "A3",
+	"Disposition Code Description": "Active Full SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/25/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.59843",
+	"Longitude": "-73.98315",
+	"Address": "49          AVENUE T",
+	"Community Board": "311"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A95273",
+	"BIN": "3430688",
+	"Disposition Code": "A3",
+	"Disposition Code Description": "Active Full SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/25/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.65486",
+	"Longitude": "-73.91763",
+	"Address": "506         EAST   94 STREET",
+	"Community Board": "317"
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A95274",
+	"BIN": "3418301",
+	"Disposition Code": "A3",
+	"Disposition Code Description": "Active Full SWO",
+	"Disposition Category": "ACTIVE",
+	"Last Disposition Date": "12/25/2026",
+	"Last Disposition Year": "2026",
+	"Latitude": "40.67309",
+	"Longitude": "-73.95683",
+	"Address": "660         STERLING PLACE",
+	"Community Board": "308"
  },
  {
 	"Borough Name": "Queens",
